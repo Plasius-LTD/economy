@@ -5,6 +5,20 @@ promotion is owned by the approved GitHub CD workflow.
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.11.11] - 2026-12-13
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13).
 
 - **Added**
@@ -491,3 +505,4 @@ promotion is owned by the approved GitHub CD workflow.
 [0.11.8]: https://github.com/Plasius-LTD/economy/releases/tag/v0.11.8
 [0.11.9]: https://github.com/Plasius-LTD/economy/releases/tag/v0.11.9
 [0.11.10]: https://github.com/Plasius-LTD/economy/releases/tag/v0.11.10
+[0.11.11]: https://github.com/Plasius-LTD/economy/releases/tag/v0.11.11
